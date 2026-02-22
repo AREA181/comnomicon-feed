@@ -1,0 +1,409 @@
+{
+  "collection": {
+    "name": "The Comnomicon Collection — Spring 2026",
+    "series_name": "The Comnomicon Collection",
+    "artist": "NoMo / MONKISM",
+    "host_site": "Area181.com",
+    "platform": "Indy.Auction",
+    "auction_house": "ART Fort 321",
+    "partners": [
+      "AREA 181",
+      "ART Fort 321"
+    ],
+    "social": {
+      "twitter": "SDspaceforce",
+      "instagram": "Super_Duper_Space_Force"
+    },
+    "auction_window": {
+      "start": "2026-03-01T13:13:00-05:00",
+      "end": "2026-04-05T04:20:00-04:00",
+      "timezone_note": "Window crosses from EST (UTC-05:00) to EDT (UTC-04:00)."
+    },
+    "overview": "Original comics, unsealed, dissected, and reassembled as tribute and commentary. Works are rebuilt from the artist’s personal archive (1960s–mid-1990s), honoring the visual language of youth—especially the ’80s and ’90s—and recontextualizing superhero myth as a memory-object.",
+    "process_rules": [
+      "Each piece begins as a comic book fully taken apart page-by-page, then rebuilt into a new composition.",
+      "Cover is always placed in the upper-left corner; exception: the king-sized annual in this sale is intentionally coverless.",
+      "Surface variation (creases, layer-set, dimensional texture) is intentional and part of the finished work."
+    ],
+    "surface_profile_scale": {
+      "1": "Smooth",
+      "2": "Light",
+      "3": "Moderate",
+      "4": "Pronounced",
+      "5": "Highly Textured / Dimensional"
+    },
+    "standard_dimensions_in": {
+      "width": 30,
+      "height": 40
+    },
+    "included_with_purchase_default": "Limited-edition electroplated gold Monkism Art Coin",
+    "display_recommendations_default": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market)."
+  },
+  "lots": [
+    {
+      "lot_number": 1,
+      "title": "The Comnomicon / Captain America ’88",
+      "year": 2026,
+      "source_comic": {
+        "title": "Captain America",
+        "issue": "#344",
+        "comic_year": 1988
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "gold leaf"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Dismantles an original comic and reassembles it into a unified composition—tribute and cultural commentary—with pen, paint, metallic accents, and layered fragments creating a new myth surface.",
+      "image_asset": "000 Comnomicon. Captain America Snake President cover small high res.jpg"
+    },
+    {
+      "lot_number": 2,
+      "title": "Comnomicon / X-Men ’88",
+      "year": 2026,
+      "source_comic": {
+        "title": "X-Men",
+        "issue": "#234",
+        "comic_year": 1988
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 3,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Reconstructs the comic into a re-authored composition, preserving identity while disrupting reading order—fragments, paint, and ink turn superhero mythology into a modern echo.",
+      "image_asset": "001 Comnomicon. Xmen 234 square.jpg"
+    },
+    {
+      "lot_number": 3,
+      "title": "Comnomicon / Watchmen",
+      "year": 2026,
+      "source_comic": {
+        "title": "Watchmen (cover source)",
+        "issue": null,
+        "comic_year": 1987
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "white conté"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 2,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Reframes Watchmen’s culturally loaded visual language into a unified field of fragments, ink, paint, and tonal highlights—tribute and re-contextualization of modern myth.",
+      "image_asset": "003 Comnomicon SIgnature Series. Watchmen black border high res.jpg"
+    },
+    {
+      "lot_number": 4,
+      "title": "Comnomicon / Daredevil",
+      "year": 2026,
+      "source_comic": {
+        "title": "Daredevil",
+        "issue": "#195",
+        "comic_year": 1983
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "charcoal",
+        "white conté",
+        "enamel",
+        "gold leaf"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Rebuilds an original comic into a single image field—grit balanced with lyricism—layered fragments reading like memory, motion, and moral tension.",
+      "image_asset": "004 Comnomicon SIgnature Series. Daredevil black border high res.jpg"
+    },
+    {
+      "lot_number": 5,
+      "title": "Comnomicon / Superman",
+      "year": 2026,
+      "source_comic": {
+        "title": "Superman (source comic)",
+        "issue": null,
+        "comic_year": 1988
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "charcoal"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 3,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Mythic iconography reassembled into a new field of fragments, drawing, and paint—the superhero treated as symbol and memory-object.",
+      "image_asset": "005 Comnomicon SIgnature Series. Superman black border high res.jpg"
+    },
+    {
+      "lot_number": 6,
+      "title": "Comnomicon / Captain America",
+      "year": 2026,
+      "source_comic": {
+        "title": "Captain America",
+        "issue": "#250",
+        "comic_year": "Listed as 1990s"
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "charcoal",
+        "white conté crayons"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 5,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Fragmented heroism rebuilt into a unified composition; ink, paint, charcoal, and conté create a lived-memory surface—kinetic, dimensional, deliberately handled.",
+      "image_asset": "006 Comnomicon SIgnature Series. Captain America Gumby black border high res.jpg"
+    },
+    {
+      "lot_number": 7,
+      "title": "Comnomicon / Daredevil",
+      "year": 2026,
+      "source_comic": {
+        "title": "Daredevil",
+        "issue": "#182",
+        "comic_year": 1982
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "charcoal",
+        "white conté crayon"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Noir voltage pushed across layered fragments—motion, impact, and memory compressed into one surface.",
+      "image_asset": "007 Comnomicon SIgnature Series. Daredevil Electra Dies black border high res.jpg"
+    },
+    {
+      "lot_number": 8,
+      "title": "Comnomicon / She-Hulk",
+      "year": 2026,
+      "source_comic": {
+        "title": "She-Hulk",
+        "issue": "#1",
+        "comic_year": "Listed as 1990s"
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Bold, kinetic reassembly—iconography turned into a contemporary statement about power, presence, and performance.",
+      "image_asset": "008 Comnomicon SIgnature Series. She hulk black border high res.jpg"
+    },
+    {
+      "lot_number": 9,
+      "title": "Comnomicon / Silver Hawks",
+      "year": 2026,
+      "source_comic": {
+        "title": "Silver Hawks",
+        "issue": "#1",
+        "comic_year": 1987
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "charcoal",
+        "white conté crayon"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Retro-futurism rebuilt as contemporary artifact; broadcast-memory energy—shiny, fast, mythic—with the source present as proof.",
+      "image_asset": "009 Comnomicon SIgnature Series. Silver Seahawks black border high res.jpg"
+    },
+    {
+      "lot_number": 10,
+      "title": "Comnomicon / Chuck Norris",
+      "year": 2026,
+      "source_comic": {
+        "title": "Chuck Norris",
+        "issue": "#1",
+        "comic_year": 1987
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "charcoal",
+        "white conté crayon"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Pop bravado reconstructed; ink, paint, charcoal, and conté ride the rebuilt architecture—spectacle, toughness, and American myth-making.",
+      "image_asset": "010 Comnomicon SIgnature Series. Black Chuck Norris Black Border high res.jpg"
+    },
+    {
+      "lot_number": 11,
+      "title": "Comnomicon / Spider-Ham",
+      "year": 2026,
+      "source_comic": {
+        "title": "Spider-Ham",
+        "issue": "#15",
+        "comic_year": 1987
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Comedy-book energy rebuilt with compositional muscle—humor and hero tropes sharpened into a contemporary image-field.",
+      "image_asset": "011 Comnomicon SIgnature Series.Spider Ham black border high res.jpg"
+    },
+    {
+      "lot_number": 12,
+      "title": "Comnomicon / Dr. Strange",
+      "year": 2026,
+      "source_comic": {
+        "title": "Doctor Strange",
+        "issue": "#52",
+        "comic_year": 1982
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "gold leaf"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Mysticism rebuilt as artifact; ritual-collage feel—symbols, motion, and atmosphere fused while source identity stays undeniable.",
+      "image_asset": "012 Comnomicon SIgnature Series. Dr Strange black border high res.jpg"
+    },
+    {
+      "lot_number": 13,
+      "title": "Comnomicon / Xavier: Renegade Angel",
+      "year": 2026,
+      "source_comic": {
+        "title": "X-Men Annual",
+        "issue": "#3",
+        "comic_year": 1979
+      },
+      "dimensions_in": {
+        "width": 30,
+        "height": 40
+      },
+      "materials": [
+        "pen & ink",
+        "acrylic",
+        "enamel",
+        "gold leaf"
+      ],
+      "medium": "Mixed media",
+      "surface_profile": 4,
+      "construction_notes": "Reinforced backing using heavy-duty packaging tape (studio method).",
+      "display_recommendations": "Suggested framing: UV-protective glazing with matting (typical $500+ depending on market).",
+      "included_with_purchase": "Limited-edition electroplated gold Monkism Art Coin",
+      "description": "Vintage comic material rebuilt as relic/remix; metallic accents and ink interventions act like visual memory stitches.",
+      "image_asset": "013 Comnomicon SIgnature Series. Xmen Annual 3 black border high res.jpg",
+      "cover_rule_exception_note": "This is the king-sized annual listed as intentionally coverless in the collection rules."
+    }
+  ],
+  "defaults_applied": {
+    "display_recommendations": "Applied collection default to any lot where display_recommendations is null.",
+    "included_with_purchase": "Applied collection default to any lot where included_with_purchase is null."
+  },
+  "source_notes": [
+    "Lot texts and collection overview derived from the official auction catalog PDF.",
+    "Event intro statement derived from the Ai-ONE intro statement script PDF.",
+    "Image assets are internal filenames provided for the high-res images associated with each lot (not public URLs)."
+  ],
+  "generated_at": "2026-02-22T00:30:52.511468+00:00"
+}
